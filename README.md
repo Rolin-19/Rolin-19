@@ -68,6 +68,3 @@ https://github.com/Rolin-19/biodiversity-national-parks
 | 💻 **GitHub** | https://github.com/Rolin-19 |
 | 🤝 **Collab** | Terbuka untuk belajar bersama dan proyek kecil yang membantu UMKM |
 
----
-
-*Dibuat dari isi repo saya sendiri di https://github.com/Rolin-19?tab=repositories — gaya tampilan terinspirasi dari profil https://github.com/rhanadam32, tapi isi dan skill-nya hanya yang memang ada di repo saya.*
