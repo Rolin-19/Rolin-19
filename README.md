@@ -1,23 +1,23 @@
 # Rolin Stallin Sitorus — Rolin-19
 
-> **Menjadi AI builder di masa yang akan datang.**
+> **Membangun teknologi kecerdasan buatan untuk membantu menyelesaikan masalah sehari-hari.**
 >
-> Jogja, Indonesia · Membangun AI dan aplikasi yang membantu orang di sekitar.
+> Yogyakarta, Indonesia · Membangun teknologi kecerdasan buatan dan aplikasi yang membantu orang di sekitar.
 >
 > 🌐 Portfolio: https://rolin-19.github.io/
 > 💻 GitHub: https://github.com/Rolin-19
 
 ---
 
-## 🕹️ TECHNICAL STACK // KEMAMPUAN SAYA
+## Kemampuan Saya
 
-> Stack yang saya gunakan di repo saya sendiri.
+> Teknologi yang saya gunakan di repo saya sendiri.
 
 ```
 HTML · CSS · Python · JavaScript
 Jupyter Notebook · pandas · scipy
-Data Analysis · GitHub Pages
-Cloudflare Workers · AI / Vibe Coding
+Analisis Data · GitHub Pages
+Cloudflare Workers · Kecerdasan Buatan
 ```
 
 ---
@@ -30,7 +30,7 @@ Cloudflare Workers · AI / Vibe Coding
 
 ---
 
-## 🚀 PROJECTS // PINNED
+## Proyek Saya
 
 ### 1. hackathon-anti-judol-tracker
 Alat riset OSINT pasif (crt.sh), normalisasi URL, dan pelacak antrean submit mode solo untuk Hackathon Berantas Web Ilegal di Indo.
@@ -60,9 +60,9 @@ https://github.com/Rolin-19/biodiversity-national-parks
 
 ---
 
-## 📡 SAVE POINT // CONTACT
+## Kontak
 
-| CHANNEL | ADDRESS / LINK |
+| Saluran | Tautan |
 | --- | --- |
 | 🌐 **Portfolio** | https://rolin-19.github.io/ |
 | 💻 **GitHub** | https://github.com/Rolin-19 |
