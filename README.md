@@ -39,7 +39,7 @@ https://github.com/Rolin-19/hackathon-anti-judol-tracker
 
 ### 2. portfolio-ai-overview-template
 Template portofolio editorial dwibahasa (ID/EN) dengan pencarian Google-style AI Overview dan halaman CV ATS siap cetak PDF.
-HTML, CSS, sedikit JavaScript, Cloudflare Workers untuk backend AI. API key disimpan sebagai secret, bukan di repo.
+HTML, CSS, sedikit JavaScript, dan Cloudflare Workers untuk bagian kecerdasan buatannya.
 Live demo: https://rolin-19.github.io/portfolio-ai-overview-template/
 https://github.com/Rolin-19/portfolio-ai-overview-template
 
