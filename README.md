@@ -2,38 +2,23 @@
 
 > **Menjadi AI builder di masa yang akan datang.**
 >
-> Jogja, Indonesia · Sedang belajar membangun AI dan aplikasi yang membantu orang di sekitar.
+> Jogja, Indonesia · Membangun AI dan aplikasi yang membantu orang di sekitar.
 >
 > 🌐 Portfolio: https://rolin-19.github.io/
 > 💻 GitHub: https://github.com/Rolin-19
 
 ---
 
-## 🕹️ TECHNICAL STACK // SKILL METER
+## 🕹️ TECHNICAL STACK // KEMAMPUAN SAYA
 
-> Jujur saja: ini yang sudah saya pakai di repo saya, dan semuanya masih dalam tahap belajar dan membangun. Bukan klaim ahli.
+> Stack yang saya gunakan di repo saya sendiri.
 
 ```
-+----------------------------------------------------------------------+
-|  SKILL_STATS.TXT  ::  YANG SUDAH SAYA PAKAI DI REPO                  |
-+----------------------------+--------------------------+--------------+
-|  STACK                     |  METER                   |  LEVEL       |
-+----------------------------+--------------------------+--------------+
-|  HTML                      |  [██████████████░░░░░░]  |  Membangun   |
-|  CSS                       |  [██████████████░░░░░░]  |  Membangun   |
-|  Python                    |  [██████████░░░░░░░░░░]  |  Belajar     |
-|  JavaScript                |  [██████░░░░░░░░░░░░░░]  |  Sedikit     |
-|  Jupyter Notebook          |  [██████████░░░░░░░░░░]  |  Belajar     |
-|  pandas / scipy            |  [██████████░░░░░░░░░░]  |  Belajar     |
-|  Data Analysis / Statistik |  [██████████░░░░░░░░░░]  |  Latihan     |
-|  GitHub Pages              |  [████████████░░░░░░░░]  |  Membangun   |
-|  Cloudflare Workers        |  [██████░░░░░░░░░░░░░░]  |  Belajar     |
-|  AI / Vibe Coding          |  [██████████░░░░░░░░░░]  |  Belajar     |
-+----------------------------+--------------------------+--------------+
+HTML · CSS · Python · JavaScript
+Jupyter Notebook · pandas · scipy
+Data Analysis · GitHub Pages
+Cloudflare Workers · AI / Vibe Coding
 ```
-
-**Yang tidak saya tulis di sini, saya belum kuasai.**
-Saya tidak menulis PHP, Laravel, Golang, Vue, MySQL, atau PostgreSQL — karena itu belum ada di repo saya.
 
 ---
 
@@ -41,9 +26,7 @@ Saya tidak menulis PHP, Laravel, Golang, Vue, MySQL, atau PostgreSQL — karena 
 
 - 🤖 **`[FOKUS]`** Belajar membuat dan mengulik bagian-bagian AI, supaya masalah di sekitar bisa jadi alat yang membantu manusia.
 - 🛠️ **`[SEDANG DIBANGUN]`** Aplikasi untuk UMKM di Jogja, untuk Jogja AI Sprint — dibuat dengan open code, dibantu Gemini untuk server dan HTML.
-- 📚 **`[BELAJAR]`** Belajar dari YouTube di sela kerja: model AI, API key, token, dan vibe coding. Saya ingin paham, bukan sekadar menempel kode.
-- 🎬 **`[KERJA]`** Saat ini tim operasional di bioskop di Jogja. Saya ingin pindah ke kerja IT di kantor sebagai penyelesai masalah.
-- 📝 **`[CATATAN]`** Saya gampang lupa hal-hal tertentu, jadi saya mencatat ide dan langkah kecil supaya tidak hilang.
+- 📚 **`[BELAJAR]`** Model AI, API key, token, dan vibe coding.
 
 ---
 
