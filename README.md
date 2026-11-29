@@ -22,11 +22,11 @@ Cloudflare Workers · AI / Vibe Coding
 
 ---
 
-## 📜 QUEST LOG // ABOUT ME
+## Tentang Saya
 
-- 🤖 **`[FOKUS]`** Belajar membuat dan mengulik bagian-bagian AI, supaya masalah di sekitar bisa jadi alat yang membantu manusia.
-- 🛠️ **`[SEDANG DIBANGUN]`** Aplikasi untuk UMKM di Jogja, untuk Jogja AI Sprint — dibuat dengan open code, dibantu Gemini untuk server dan HTML.
-- 📚 **`[BELAJAR]`** Model AI, API key, token, dan vibe coding.
+- **Fokus:** Mempelajari dan mengembangkan teknologi kecerdasan buatan untuk mengubah masalah sehari-hari menjadi solusi yang bermanfaat bagi masyarakat.
+- **Sedang dikerjakan:** Membangun aplikasi untuk membantu usaha kecil dan menengah di Yogyakarta dalam ajang Jogja AI Sprint.
+- **Sedang dipelajari:** Cara kerja teknologi kecerdasan buatan dan cara membangun aplikasi dengannya.
 
 ---
 
